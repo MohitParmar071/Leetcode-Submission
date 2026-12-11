@@ -14,6 +14,7 @@
 | [0075-sort-colors](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0118-pascals-triangle/) | Easy |
+| [0119-pascals-triangle-ii](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0189-rotate-array/) | Medium |
@@ -98,6 +99,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0053-maximum-subarray/) | Medium |
 | [0118-pascals-triangle](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0118-pascals-triangle/) | Easy |
+| [0119-pascals-triangle-ii](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
