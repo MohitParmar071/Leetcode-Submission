@@ -14,6 +14,7 @@
 | [0088-merge-sorted-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0118-pascals-triangle/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0189-rotate-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0189-rotate-array/) | Medium |
 | [0229-majority-element-ii](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0229-majority-element-ii/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -33,6 +34,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0002-add-two-numbers/) | Medium |
 | [0048-rotate-image](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0048-rotate-image/) | Medium |
+| [0189-rotate-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0189-rotate-array/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +75,7 @@
 | [0027-remove-element](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0027-remove-element/) | Easy |
 | [0075-sort-colors](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0088-merge-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0189-rotate-array/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
