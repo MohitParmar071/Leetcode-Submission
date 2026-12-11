@@ -22,6 +22,7 @@
 | [0485-max-consecutive-ones](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0735-asteroid-collision](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0735-asteroid-collision/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
