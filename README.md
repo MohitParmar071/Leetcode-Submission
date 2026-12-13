@@ -11,6 +11,7 @@
 | [0027-remove-element](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0027-remove-element/) | Easy |
 | [0048-rotate-image](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0053-maximum-subarray/) | Medium |
+| [0054-spiral-matrix](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0054-spiral-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0118-pascals-triangle/) | Easy |
@@ -78,6 +79,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0048-rotate-image/) | Medium |
+| [0054-spiral-matrix](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0054-spiral-matrix/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -129,6 +131,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0054-spiral-matrix/) | Medium |
 | [0735-asteroid-collision](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0735-asteroid-collision/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Tree
