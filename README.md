@@ -9,6 +9,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0027-remove-element/) | Easy |
+| [0031-next-permutation](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0031-next-permutation/) | Medium |
 | [0048-rotate-image](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0054-spiral-matrix/) | Medium |
@@ -86,6 +87,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0027-remove-element/) | Easy |
+| [0031-next-permutation](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0088-merge-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/MohitParmar071/Leetcode-Submission/tree/main/0189-rotate-array/) | Medium |
